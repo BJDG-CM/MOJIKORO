@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.site-package/
+.openai/
+data/raw/*.json
+*.log

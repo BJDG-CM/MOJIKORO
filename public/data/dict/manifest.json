@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "shardCount": 64,
+  "entryCount": 218290,
+  "surfaceCount": 464362,
+  "source": "JMdict via jmdict-simplified",
+  "sourceVersion": "3.6.2",
+  "generatedAt": "2026-08-08T11:53:48.639Z"
+}
