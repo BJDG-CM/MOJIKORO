@@ -16,6 +16,7 @@ export interface KanjiInfo {
 export interface DictionaryManifest {
   schemaVersion: number;
   shardCount: number;
+  shardSizes: number[];
   entryCount: number;
   surfaceCount: number;
   source: string;

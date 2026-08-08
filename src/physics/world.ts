@@ -20,7 +20,7 @@ import { getLanguageObject, type CompositionNode, type LanguageBody, type Langua
 
 interface WorldCallbacks {
   onInspect: (object: LanguageObject | null, x?: number, y?: number) => void;
-  onNotice: (message: "limit" | "merged" | "broken" | "notWord" | "cantBreak" | "recipeReady" | "randomSummoned") => void;
+  onNotice: (message: "limit" | "merged" | "broken" | "notWord" | "cantBreak" | "recipeReady" | "randomLoading" | "randomSummoned") => void;
 }
 
 interface Particle {
@@ -36,9 +36,6 @@ const MAX_TEXT_LENGTH = 12;
 const MERGE_SPEED = 4.6;
 const BREAK_SPEED = 11.5;
 const KANJI_BREAK_SPEED = 15;
-const RANDOM_WORDS = [
-  "火", "氷", "雲", "羽", "鉄", "風船", "磁石", "爆発", "雷", "雪", "光", "影", "波", "嵐", "夢", "猫", "跳ぶ", "滑る", "速い", "重い", "静か",
-] as const;
 
 export class LanguageWorld {
   private readonly engine = Engine.create({ gravity: { x: 0, y: 1, scale: .001 } });
@@ -119,8 +116,10 @@ export class LanguageWorld {
   }
 
   async spawnRandom(): Promise<void> {
-    const word = RANDOM_WORDS[Math.floor(Math.random() * RANDOM_WORDS.length)];
-    await this.spawn(word, true, {
+    this.callbacks.onNotice("randomLoading");
+    const entry = await this.dictionary.randomEntry().catch(() => undefined);
+    if (!entry) return;
+    await this.spawn(entry.word, true, {
       x: this.width * (.32 + Math.random() * .42),
       y: 56,
       velocityX: (Math.random() - .5) * 4,

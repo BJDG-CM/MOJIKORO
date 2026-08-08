@@ -19,7 +19,7 @@ const copy = {
     language: "言語", close: "閉じる", keyboard: "かなキーボード", hideKeyboard: "キーボードを閉じる", hiragana: "ひらがな", katakana: "カタカナ", delete: "一字消す", clear: "すべて消す", small: "小文字",
     playTitle: "まずは、これ！", combineTip: "文字を重ねて離すと合体", splitTip: "単語をダブルクリックで分解", traitTitle: "文字の性格", heavy: "重い", bouncy: "はずむ", floating: "浮く", warm: "熱い", cold: "冷たい", slippery: "すべる", sticky: "結ぶ", energetic: "速い",
     notWord: "その並びは、まだことばになりません", cantBreak: "この文字は、これ以上分けられません", recipeReady: "文字をつかんで、相手に重ねてみよう",
-    random: "ランダムなことばを呼ぶ", randomSummoned: "どんな性格のことばかな？",
+    random: "辞書からランダムに呼ぶ", randomLoading: "46万語の辞書から選んでいます…", randomSummoned: "どんな性格のことばかな？",
   },
   ko: {
     tagline: "글자가, 데굴데굴.", character: "글자", word: "단어", placeholder: "일본어를 입력하세요…", throw: "던지기",
@@ -32,7 +32,7 @@ const copy = {
     language: "언어", close: "닫기", keyboard: "가나 키보드", hideKeyboard: "키보드 닫기", hiragana: "히라가나", katakana: "가타카나", delete: "한 글자 지우기", clear: "모두 지우기", small: "작은 글자",
     playTitle: "이것부터 해봐요!", combineTip: "글자를 겹쳐 놓으면 합성", splitTip: "단어를 더블클릭하면 분리", traitTitle: "글자의 성격", heavy: "무거움", bouncy: "통통 튐", floating: "떠오름", warm: "뜨거움", cold: "차가움", slippery: "미끄러움", sticky: "달라붙음", energetic: "빠름",
     notWord: "이 순서는 아직 단어가 아니에요", cantBreak: "이 글자는 더 나눌 수 없어요", recipeReady: "글자를 잡아 서로 겹쳐 보세요",
-    random: "무작위 단어 소환", randomSummoned: "이번 단어는 어떤 성격일까요?",
+    random: "사전에서 무작위 소환", randomLoading: "46만 개 표기 중 하나를 고르는 중…", randomSummoned: "이번 단어는 어떤 성격일까요?",
   },
   en: {
     tagline: "Let the letters roll.", character: "Character", word: "Word", placeholder: "Type something in Japanese…", throw: "Throw",
@@ -45,7 +45,7 @@ const copy = {
     language: "Language", close: "Close", keyboard: "Kana keyboard", hideKeyboard: "Hide keyboard", hiragana: "Hiragana", katakana: "Katakana", delete: "Delete one", clear: "Clear all", small: "Small kana",
     playTitle: "Try this first!", combineTip: "Overlap and release to combine", splitTip: "Double-click a word to split", traitTitle: "Material traits", heavy: "Heavy", bouncy: "Bouncy", floating: "Floating", warm: "Hot", cold: "Cold", slippery: "Slippery", sticky: "Binding", energetic: "Fast",
     notWord: "That order is not a word yet", cantBreak: "This character cannot split any further", recipeReady: "Grab one piece and overlap it with another",
-    random: "Summon a random word", randomSummoned: "What kind of personality did this word get?",
+    random: "Summon from the dictionary", randomLoading: "Choosing from 464,000 dictionary forms…", randomSummoned: "What kind of personality did this word get?",
   },
 } as const;
 

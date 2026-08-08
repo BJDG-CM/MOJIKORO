@@ -82,6 +82,7 @@ await writeFile(join(OUT_DIR, "components.json"), JSON.stringify(sortedComponent
 await writeFile(join(OUT_DIR, "dict", "manifest.json"), JSON.stringify({
   schemaVersion: 1,
   shardCount: SHARD_COUNT,
+  shardSizes: shards.map((shard) => shard.size),
   entryCount: jmdict.words.length,
   surfaceCount,
   source: "JMdict via jmdict-simplified",
