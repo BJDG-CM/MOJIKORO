@@ -58,8 +58,10 @@ export class DictionaryService {
   }
 
   private async fetchJson<T>(path: string): Promise<T> {
-    const response = await fetch(path);
-    if (!response.ok) throw new Error(`${path}: ${response.status}`);
+    const base = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+    const resolvedPath = `${base}${path.replace(/^\//, "")}`;
+    const response = await fetch(resolvedPath);
+    if (!response.ok) throw new Error(`${resolvedPath}: ${response.status}`);
     return response.json() as Promise<T>;
   }
 }

@@ -2,6 +2,8 @@
 
 [日本語](README.md) · [한국어](README.ko.md) · [English](README.en.md)
 
+**[브라우저에서 플레이](https://bjdg-cm.github.io/MOJIKORO/)**
+
 문자가 데굴데굴 굴러다니듯 일본어 글자와 단어를 집고, 던지고, 부딪치고, 합성하고, 깨뜨리는 2D 물리 샌드박스입니다. `電 + 車 → 電車`처럼 JMdict가 만들 수 있는 단어를 결정하고, KANJIDIC2의 획수가 한자의 무게에 영향을 줍니다.
 
 ## 주요 기능
