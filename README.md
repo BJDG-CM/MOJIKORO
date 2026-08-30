@@ -2,7 +2,7 @@
 
 [日本語](README.md) · [한국어](README.ko.md) · [English](README.en.md)
 
-**[ブラウザーで遊ぶ](https://bjdg-cm.github.io/MOJIKORO/)**
+**[ブラウザーで遊ぶ](https://yejunlee.com/MOJIKORO/)**
 
 文字がころころ転がるように、日本語の文字や単語をつかみ、投げ、ぶつけ、合成し、砕くことができる 2D 物理サンドボックスです。`電 + 車 → 電車` のように、JMdict がクラフト可能な語彙を決め、KANJIDIC2 の画数が漢字の重さに影響します。
 

@@ -2,7 +2,7 @@
 
 [日本語](README.md) · [한국어](README.ko.md) · [English](README.en.md)
 
-**[Play in your browser](https://bjdg-cm.github.io/MOJIKORO/)**
+**[Play in your browser](https://yejunlee.com/MOJIKORO/)**
 
 A 2D physics sandbox where Japanese characters roll around—*koro-koro*. Grab them, throw them, collide them, craft them, and break them apart. JMdict determines whether `電 + 車 → 電車` can exist, while KANJIDIC2 stroke counts influence the physical weight of kanji.
 
